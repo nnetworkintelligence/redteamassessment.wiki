@@ -10,21 +10,22 @@ Red Team Assessment is fundamentally a taunt preliminary of how well your kin, p
 
 In general, a typical red team Assessment exercise involves the following:
 
-  Recreated phishing and social designing assaults focused at staff
-Gathering data found on sites and web-based life – this data would then be able to be utilized for social building
-Bypassing lock and access control frameworks
- Appraisal and endeavoured invasion of any web associated administrations or gadgets
-Endeavours to physically get to the premises
- Endeavours to evacuate information.
+- Recreated phishing and social designing assaults focused at staff
+- Gathering data found on sites and web-based life – this data would then be able to be utilized for social building
+- Bypassing lock and access control frameworks
+- Appraisal and endeavoured invasion of any web associated administrations or gadgets
+- Endeavours to physically get to the premises
+- Endeavours to evacuate information.
 
 
 Importance of Red Team Assessment
 
 An inclusive Red Team Assessment will expose liabilities and risks regarding
 
-Social engineering (onsite, telephone, email/text, chat)
-Physical attacks (pen-drive bypass, camera evasion, alarm bypass, Wi-Fi attack etc.)
-Networks, applications, switches, mobile devices
+- Social engineering (onsite, telephone, email/text, chat)
+- Physical attacks (pen-drive bypass, camera evasion, alarm bypass, Wi-Fi attack etc.)
+- Networks, applications, switches, mobile devices
+
 What Are the Possible Outcomes from Not Using Red Team Assessment?
 
 Customary tests are restricted to recognizing issues at a point in time, notwithstanding that, they likewise have constrained degrees and regularly leave the imitating of a foe's conduct totally good and gone. The outcome is a fragmented perspective of the risk scene, which fundamentally lessens the security group's capacity to react to a genuine assault.
@@ -38,7 +39,7 @@ A typical oversight is trusting that security testing ought to be limited to sub
 In the present cybersecurity danger setting, anybody can be an unfortunate casualty, from partnerships to private ventures or even people. Aggressors are not restricted to taking information, but rather they are likewise intrigued into accessing a wide range of IT foundation, even little servers or cell phones, for example, cell phones and tablets can be hacked, progressed toward becoming piece of a botnet and be the automatons in charge of the following significant Denial of Service assault.
 
 The consistent danger advancement, as well as the improvement of security-related laws and directions, make it is fundamental to take a viable and persistent strategy to corporate information assurance.
- 
+https://www.niiconsulting.com/RedTeam_Assessment.php
  
  
 
